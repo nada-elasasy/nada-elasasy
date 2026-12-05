@@ -42,6 +42,6 @@ Things I built and I'm proud of.
 
 ## Reach me
 
-**[YOUR_EMAIL](mailto:YOUR_EMAIL)** · **[LinkedIn](YOUR_LINKEDIN_LINK)** · **[Medium](YOUR_MEDIUM_LINK)**
+**[YOUR_EMAIL](mailto:YOUR_EMAIL)** · **[LinkedIn](YOUR_LINKEDIN_LINK)** 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:08080c,55:9a3412,100:ff6a2a&height=130&section=footer&animation=twinkling" width="100%" alt="" />
